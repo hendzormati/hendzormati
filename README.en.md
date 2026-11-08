@@ -58,24 +58,24 @@ I enjoy exploring new technologies and putting my energy into bringing ideas to 
 
 These counts measure repository traffic and do not represent unique visitors.
 
-- **Total views: 49**
-- **Total clones: 107**
+- **Total views: 167**
+- **Total clones: 110**
 
 ### Top 3 — Most viewed projects
 
 | Rank | Project | Views |
 |---|---|---:|
-| 1 | [kubernetes-playbooks](https://github.com/hendzormati/kubernetes-playbooks) | 20 |
-| 2 | [Cuteness-Overdose-Vr](https://github.com/hendzormati/Cuteness-Overdose-Vr) | 9 |
-| 3 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 8 |
+| 1 | [kubernetes-playbooks](https://github.com/hendzormati/kubernetes-playbooks) | 51 |
+| 2 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 34 |
+| 3 | [Cocorico_RA](https://github.com/hendzormati/Cocorico_RA) | 25 |
 
 ### Top 3 — Most cloned projects
 
 | Rank | Project | Clones |
 |---|---|---:|
-| 1 | [simple-k8s-mcp-server](https://github.com/hendzormati/simple-k8s-mcp-server) | 17 |
-| 2 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 16 |
-| 3 | [chatbot-api-ensim](https://github.com/hendzormati/chatbot-api-ensim) | 12 |
+| 1 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 27 |
+| 2 | [simple-k8s-mcp-server](https://github.com/hendzormati/simple-k8s-mcp-server) | 17 |
+| 3 | [kubernetes-playbooks](https://github.com/hendzormati/kubernetes-playbooks) | 15 |
 
-Last updated : **2026-11-01 04:44 CET (Europe/Paris)**
+Last updated : **2026-11-08 04:48 CET (Europe/Paris)**
 <!-- TRAFFIC:END -->
