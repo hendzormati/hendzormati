@@ -58,24 +58,24 @@ J’aime explorer de nouvelles technologies et m’investir pleinement pour voir
 
 Ces chiffres concernent les dépôts et ne correspondent pas à des visiteurs uniques.
 
-- **Vues totales : 148**
-- **Clones totaux : 127**
+- **Vues totales : 36**
+- **Clones totaux : 114**
 
 ### Top 3 — Projets les plus consultés
 
 | Rang | Projet | Vues |
 |---|---|---:|
-| 1 | [kubernetes-playbooks](https://github.com/hendzormati/kubernetes-playbooks) | 41 |
-| 2 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 29 |
-| 3 | [Cocorico_RA](https://github.com/hendzormati/Cocorico_RA) | 22 |
+| 1 | [Cuteness-Overdose-Vr](https://github.com/hendzormati/Cuteness-Overdose-Vr) | 13 |
+| 2 | [simple-k8s-mcp-server](https://github.com/hendzormati/simple-k8s-mcp-server) | 7 |
+| 3 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 5 |
 
 ### Top 3 — Projets les plus clonés
 
 | Rang | Projet | Clones |
 |---|---|---:|
 | 1 | [Cuteness-Overdose-Vr](https://github.com/hendzormati/Cuteness-Overdose-Vr) | 45 |
-| 2 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 26 |
-| 3 | [kubernetes-playbooks](https://github.com/hendzormati/kubernetes-playbooks) | 15 |
+| 2 | [Prometheus-Grafana-Playbooks](https://github.com/hendzormati/Prometheus-Grafana-Playbooks) | 13 |
+| 3 | [kubernetes-playbooks](https://github.com/hendzormati/kubernetes-playbooks) | 11 |
 
-Dernière mise à jour : **2026-11-15 05:15 CET (Europe/Paris)**
+Dernière mise à jour : **2026-11-22 05:31 CET (Europe/Paris)**
 <!-- TRAFFIC:END -->
